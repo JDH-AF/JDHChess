@@ -1,0 +1,335 @@
+[Event "JDH Opening Theory Catalog"]
+[Opening "Sicilian Defense"]
+[Family "Sicilian Defense"]
+[ECO "B20"]
+
+1. e4 c5 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Sicilian Defense: Najdorf Variation"]
+[Family "Sicilian Defense"]
+[ECO "B90"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Sicilian Defense: Dragon Variation"]
+[Family "Sicilian Defense"]
+[ECO "B70"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 g6 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Sicilian Defense: Classical Variation"]
+[Family "Sicilian Defense"]
+[ECO "B56"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 Nc6 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Sicilian Defense: Accelerated Dragon"]
+[Family "Sicilian Defense"]
+[ECO "B34"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 g6 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Sicilian Defense: Alapin Variation"]
+[Family "Sicilian Defense"]
+[ECO "B22"]
+
+1. e4 c5 2. c3 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "French Defense"]
+[Family "French Defense"]
+[ECO "C00"]
+
+1. e4 e6 2. d4 d5 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "French Defense: Advance Variation"]
+[Family "French Defense"]
+[ECO "C02"]
+
+1. e4 e6 2. d4 d5 3. e5 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "French Defense: Winawer Variation"]
+[Family "French Defense"]
+[ECO "C15"]
+
+1. e4 e6 2. d4 d5 3. Nc3 Bb4 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "French Defense: Exchange Variation"]
+[Family "French Defense"]
+[ECO "C01"]
+
+1. e4 e6 2. d4 d5 3. exd5 exd5 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Caro-Kann Defense"]
+[Family "Caro-Kann Defense"]
+[ECO "B10"]
+
+1. e4 c6 2. d4 d5 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Caro-Kann Defense: Advance Variation"]
+[Family "Caro-Kann Defense"]
+[ECO "B12"]
+
+1. e4 c6 2. d4 d5 3. e5 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Caro-Kann Defense: Panov Attack"]
+[Family "Caro-Kann Defense"]
+[ECO "B14"]
+
+1. e4 c6 2. d4 d5 3. exd5 cxd5 4. c4 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Scandinavian Defense"]
+[Family "Scandinavian Defense"]
+[ECO "B01"]
+
+1. e4 d5 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Alekhine Defense"]
+[Family "Alekhine Defense"]
+[ECO "B02"]
+
+1. e4 Nf6 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Pirc Defense"]
+[Family "Pirc Defense"]
+[ECO "B07"]
+
+1. e4 d6 2. d4 Nf6 3. Nc3 g6 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Modern Defense"]
+[Family "Modern Defense"]
+[ECO "B06"]
+
+1. e4 g6 2. d4 Bg7 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Open Game"]
+[Family "Open Game"]
+[ECO "C20"]
+
+1. e4 e5 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Ruy Lopez"]
+[Family "Ruy Lopez"]
+[ECO "C60"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Ruy Lopez: Berlin Defense"]
+[Family "Ruy Lopez"]
+[ECO "C65"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Ruy Lopez: Morphy Defense"]
+[Family "Ruy Lopez"]
+[ECO "C77"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Italian Game"]
+[Family "Italian Game"]
+[ECO "C50"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Italian Game: Giuoco Piano"]
+[Family "Italian Game"]
+[ECO "C53"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Two Knights Defense"]
+[Family "Two Knights Defense"]
+[ECO "C55"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Scotch Game"]
+[Family "Scotch Game"]
+[ECO "C45"]
+
+1. e4 e5 2. Nf3 Nc6 3. d4 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Petrov Defense"]
+[Family "Petrov Defense"]
+[ECO "C42"]
+
+1. e4 e5 2. Nf3 Nf6 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Philidor Defense"]
+[Family "Philidor Defense"]
+[ECO "C41"]
+
+1. e4 e5 2. Nf3 d6 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Vienna Game"]
+[Family "Vienna Game"]
+[ECO "C25"]
+
+1. e4 e5 2. Nc3 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Queen's Gambit"]
+[Family "Queen's Gambit"]
+[ECO "D06"]
+
+1. d4 d5 2. c4 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Queen's Gambit Declined"]
+[Family "Queen's Gambit"]
+[ECO "D30"]
+
+1. d4 d5 2. c4 e6 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Slav Defense"]
+[Family "Slav Defense"]
+[ECO "D10"]
+
+1. d4 d5 2. c4 c6 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Semi-Slav Defense"]
+[Family "Slav Defense"]
+[ECO "D43"]
+
+1. d4 d5 2. c4 c6 3. Nc3 Nf6 4. Nf3 e6 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "London System"]
+[Family "London System"]
+[ECO "D02"]
+
+1. d4 d5 2. Nf3 Nf6 3. Bf4 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Dutch Defense"]
+[Family "Dutch Defense"]
+[ECO "A80"]
+
+1. d4 f5 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "King's Indian Defense"]
+[Family "King's Indian Defense"]
+[ECO "E60"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Grunfeld Defense"]
+[Family "Grunfeld Defense"]
+[ECO "D70"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 d5 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Nimzo-Indian Defense"]
+[Family "Nimzo-Indian Defense"]
+[ECO "E20"]
+
+1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Queen's Indian Defense"]
+[Family "Queen's Indian Defense"]
+[ECO "E12"]
+
+1. d4 Nf6 2. c4 e6 3. Nf3 b6 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Catalan Opening"]
+[Family "Catalan Opening"]
+[ECO "E00"]
+
+1. d4 Nf6 2. c4 e6 3. g3 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "English Opening"]
+[Family "English Opening"]
+[ECO "A10"]
+
+1. c4 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "English Opening: Symmetrical Variation"]
+[Family "English Opening"]
+[ECO "A30"]
+
+1. c4 c5 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Reti Opening"]
+[Family "Reti Opening"]
+[ECO "A04"]
+
+1. Nf3 d5 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Bird Opening"]
+[Family "Bird Opening"]
+[ECO "A02"]
+
+1. f4 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "King's Gambit"]
+[Family "King's Gambit"]
+[ECO "C30"]
+
+1. e4 e5 2. f4 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Danish Gambit"]
+[Family "Danish Gambit"]
+[ECO "C21"]
+
+1. e4 e5 2. d4 exd4 3. c3 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Budapest Gambit"]
+[Family "Budapest Gambit"]
+[ECO "A51"]
+
+1. d4 Nf6 2. c4 e5 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Albin Countergambit"]
+[Family "Albin Countergambit"]
+[ECO "D08"]
+
+1. d4 d5 2. c4 e5 *
+
+[Event "JDH Opening Theory Catalog"]
+[Opening "Benko Gambit"]
+[Family "Benko Gambit"]
+[ECO "A57"]
+
+1. d4 Nf6 2. c4 c5 3. d5 b5 *

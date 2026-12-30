@@ -1,0 +1,83 @@
+[Event "Selels Repertoire"]
+[Site "JDH Chess"]
+[Opening "Caro-Kann, Alien Gambit"]
+[ECO "B10"]
+[Character "Selels"]
+[Weight "115"]
+[SignaturePly "11"]
+
+1. e4 c6 2. d4 d5 3. Nd2 dxe4 4. Nxe4 Nf6 5. Ng5 h6 6. Nxf7
+
+[Event "Selels Repertoire"]
+[Site "JDH Chess"]
+[Opening "Sicilian Defence, Smith-Morra Gambit"]
+[ECO "B21"]
+[Character "Selels"]
+[Weight "105"]
+
+1. e4 c5 2. d4 cxd4 3. c3 dxc3 4. Nxc3 Nc6 5. Nf3 d6 6. Bc4 e6 7. O-O Nf6 8. Qe2
+
+[Event "Selels Repertoire"]
+[Site "JDH Chess"]
+[Opening "Danish Gambit"]
+[ECO "C21"]
+[Character "Selels"]
+[Weight "95"]
+
+1. e4 e5 2. d4 exd4 3. c3 dxc3 4. Bc4 cxb2 5. Bxb2 Nf6 6. Nxc3
+
+[Event "Selels Repertoire"]
+[Site "JDH Chess"]
+[Opening "King's Gambit"]
+[ECO "C30"]
+[Character "Selels"]
+[Weight "95"]
+
+1. e4 e5 2. f4 exf4 3. Nf3 g5 4. Bc4 g4 5. d4 gxf3 6. Qxf3
+
+[Event "Selels Repertoire"]
+[Site "JDH Chess"]
+[Opening "Budapest Gambit"]
+[ECO "A51"]
+[Character "Selels"]
+[Weight "100"]
+
+1. d4 Nf6 2. c4 e5 3. dxe5 Ng4 4. Nf3 Nc6 5. Bf4 Bb4+ 6. Nbd2 Qe7
+
+[Event "Selels Repertoire"]
+[Site "JDH Chess"]
+[Opening "Albin Countergambit"]
+[ECO "D08"]
+[Character "Selels"]
+[Weight "95"]
+
+1. d4 d5 2. c4 e5 3. dxe5 d4 4. Nf3 Nc6 5. g3 Be6 6. Bg2 Qd7
+
+[Event "Selels Repertoire"]
+[Site "JDH Chess"]
+[Opening "Benko Gambit"]
+[ECO "A57"]
+[Character "Selels"]
+[Weight "100"]
+
+1. d4 Nf6 2. c4 c5 3. d5 b5 4. cxb5 a6 5. bxa6 Bxa6 6. Nf3 d6 7. g3
+
+[Event "Selels Repertoire"]
+[Site "JDH Chess"]
+[Opening "Englund Gambit"]
+[ECO "A40"]
+[Character "Selels"]
+[Weight "85"]
+[SignaturePly "2"]
+
+1. d4 e5 2. dxe5 Nc6 3. Nf3 Qe7 4. Bf4 Qb4+
+
+[Event "Selels Repertoire"]
+[Site "JDH Chess"]
+[Opening "Latvian Gambit"]
+[ECO "C40"]
+[Character "Selels"]
+[Weight "90"]
+[SignaturePly "2"]
+
+1. e4 e5 2. Nf3 f5 3. Nxe5 Qf6 4. d4 d6
